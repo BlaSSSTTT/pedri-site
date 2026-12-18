@@ -1,6 +1,411 @@
 {
- "updated": "2026-12-18T07:51:54.900Z",
+ "updated": "2026-12-18T14:40:55.576Z",
  "items": [
+  {
+   "title": "Pedri y Xavi Espart, disponibles para Flick ante Real Sociedad",
+   "source": "France 24",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON29nZXIyV0J5VV9hUEFKcWxGTW5YQnVaNVUtVmlKdE8xRHlVLVhqWGZ1TUlrNjdXeDR5M0VkRWNlV2NJU0RhdEtaZUNSaVJfYWtMRWNER2U5VWQzR0o4dGh1TzhNRkVxVE15VTVzYkZDMEpTMXlLRTM0bmVNTEhyQW1tMUkxd0xMU3pmOU5lbzlYeGFYYngzX2tsS3pBVnU1bG1uYU1JX3Jkc084bTZTbHJRZXM?oc=5",
+   "lang": "es",
+   "category": "news",
+   "published": "2026-12-18T14:23:39.000Z",
+   "found": "2026-12-18T14:40:55.576Z"
+  },
+  {
+   "title": "Hansi Flick: \"Pedri y Espart están de vuelta, podrían jugar algunos minutos\"",
+   "source": "SPORT",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYUlVa1YxcURkbFZ0enI5TDBOOWU1d3hBR0IyTnZ4ZUs0SmRuX3lsZlJ6NXhPc3NFUk16TUxOZW90QmpxdEMzYk9UNDhxdTVleFV3MmxpRkMwbi1ZQUlsOXJZalVTWi1jcmtXQ3FMbGxId2xlT3FmWUpqMTY3bFpTNUJ0TEdZMjBwZjhlNHhrSFlUZnlEYURodA?oc=5",
+   "lang": "es",
+   "category": "news",
+   "published": "2026-12-18T14:20:55.000Z",
+   "found": "2026-12-18T14:40:55.576Z"
+  },
+  {
+   "title": "Гансі Флік: «Педрі буде доступний до матчу з «Реал Сосьєдад» і зможе зіграти кілька хвилин, як і Еспарт»",
+   "source": "Tribuna.com",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ2dpNzEydTVxTmItbXR1eTJXWHpiOFR3Mnc4eXJjZmhiamNoSU9ycG05bGNYc0RQcU0zRGRYWWgtMC1UMzIyRnRyc01ZZDBYN0t0a0R2U1l1SExKWDBMd1I0QW9wS2ZHRUtfYUZiNGxrSDFWN3U2aWJqQ2tHRnlmRnhQTjN3ZTdNblg4SFRPX3EwUWdzNmN6T01GX2lJZjRIZnBjekYwZ1NTZ9IBrwFBVV95cUxOTGdrNl9FQmUzNFBHTG9nZmgzNzN0UEptUXJVYzQ4TmFzdW9zYjF5UUF2d3VTY1RneVNLckx0UTFfVUFHeFBMVEFGZlNNX0JQSkFDRnYtVzNmcUljR0dFQ2YweVF6YWNBcjdxQ3IwR3c0MmNCZ1R6cXZNSU9iUTBHb0ZUcmppbjRUV1lIRk5zb1kwcl93S3pWT3RiU0dGSF9kQUVOek9VS2RzVlozMUtN?oc=5",
+   "lang": "uk",
+   "category": "news",
+   "published": "2026-12-18T14:00:00.000Z",
+   "found": "2026-12-18T14:40:55.576Z"
+  },
+  {
+   "title": "Liga : compos probables pour FC Barcelone – Real Sociedad, samedi à 21h, avec Raphinha en tête d'affiche et Yamal, Pedri et De Jong absents",
+   "source": "Sport.fr",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQSVVEbXJFQ3ZkYU1zNTdoTGpyNG1hRFJqaVI0bEpORUNhTmZkRmJEb3ZVbG1INVRLWnFwdzRMa2tjaWkyVlVVbmFaSC1wdVAySXJhZEdJN0UyVWhrV2JBbTZSUi1fYzZvOGpONTZJZnE4cGp5emFIbDIwbWpDd1hvV09kSEs4WDZ3YklaWTJsNXFBWVlZeGdCOHJUTFl6dm5nUFVteWdVbmpGb2hsQmQxa3p2M3RmdUxOc2xGbWVNQUZOdjk0YWJoSGo3djJEZUlhaF9uRWVlWkJFRGE3VUdySTdTZnQtVm9rSFJ5N2syVF8xVEZDMUZvdWhKNU5oMkM4VTMzcg?oc=5",
+   "lang": "fr",
+   "category": "news",
+   "published": "2026-12-18T14:00:00.000Z",
+   "found": "2026-12-18T14:40:55.576Z"
+  },
+  {
+   "title": "Hansi Flick confirma que Pedri y Espart podrían jugar algunos minutos",
+   "source": "ABC",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWlJBSmF4cjllXzVvWGdHdGdvOUdFczJuT3dxYzhCRlBlQ0N5YUlqalhMM1o4NGNxdkpKQ0N3ekkydmVNZVdrTkFnZG9WZHJneGt1ejlESnA4VlRtZC1PbWtMZlh4UnQxTnNNMWg5U2txQXlTc0RiTzRBbEtuZ3NJN0dWeUFVM2V4ZS0wUHpkejA3aEc0anl2Umo1LVFfTXZjTzFOa2c0ZW7SAa4BQVVfeXFMUFVEODFjc1hjVDFkbnhRMDJjN09DcGNleXU2aXhET0tZY1FPYzBYMXU2eEJaeG1FYTdIeXhNQWd3WlExenhuRE5wM180NDVNM0lqZTJIWGVzQ1g2dHBEWjFmVVBNa2ZETHZTMDdGb1EzUXFkODJBRF95WG1HWWpldmdEb1F3ZmtWaE95NU0wMWp4T0N6MURjTlZFWFJfVjRJanRRTndMTHlXcFl5VXNR?oc=5",
+   "lang": "es",
+   "category": "news",
+   "published": "2026-12-18T13:42:59.000Z",
+   "found": "2026-12-18T14:40:55.576Z"
+  },
+  {
+   "title": "Flick: \"Pedri y Espart están de vuelta, podrían jugar algunos minutos\"",
+   "source": "ABC",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTXdUcGZlSklibnB5OW00ME1KeGdEemF3V3BTaEpqM3diRkxPSnlOTmk1NVNfTll0UlBFXzRpTGdqY283cXRUWG1lV3dHMlNSZy1VeU9yRnF2SjhDUWFVSFc0X2VYUjhZU24xNW1BVGhHNEVsb1AtZlJmWXI2UVgzTHRaak9wUVIyTVd0S0pJSnpVdFdBUEliLWg0TUZKZ9IBowFBVV95cUxNc2VGaUo5UlZQd0lBR0I5MkdkYnIzM1BMaGl5bmRJODFVOGdlTWJuZE9FS2VPSmRjWG1nMUtCRlg5VzVPeXEyX05MMDZUam9JS2dSVWM2LU4xeDhXeFJxbU1zNHJaV0tzQlBZVXQ3bUIzTHQ5TG9sUzJrUzY4MmxHaTIzX1FjU2Z0c1EyNmhTbGRMRC1EOVZhS01zQmtDZlRBTmRZ?oc=5",
+   "lang": "es",
+   "category": "news",
+   "published": "2026-12-18T13:37:29.000Z",
+   "found": "2026-12-18T14:40:55.576Z"
+  },
+  {
+   "title": "Pedri and Xavi Espart could feature for Barcelona vs Real Sociedad",
+   "source": "Barca Blaugranes",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRG94Tkc0OEtQVTBGbTROdXdGUEJZN2hZLUZSejZMT25RaEx3Z3cwSXJWV3J5dVJZcjl1Y19HMmNqSzc5YkI4OEVqZmEtSERyaWJ4ZFp0bmYtQ0o5NU1sQTVmeWpBQ29lU0U3X0xlSzhtRVUyeTE4M1B5SE1WeTdhaXZMMGhoNkhVc1Vvbk4tRjBoNm1VUXBQcVR0SlJiTl96TjlCMA?oc=5",
+   "lang": "en",
+   "category": "news",
+   "published": "2026-12-18T13:31:55.000Z",
+   "found": "2026-12-18T14:40:55.576Z"
+  },
+  {
+   "title": "Flick ritrova Pedri ed Espart: \"Saranno disponibili\"",
+   "source": "Alfredo Pedullà",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUzI4ZkRjeFNvMlRwbEZZaWNhOG5ZRXJGdWFQMUR3Q3h3cl85SkMybGNCOHRrQXhHZFpRTkpaNDRUU3ZXbTcxSWkyN01HYUR3azNVb0FPMENTOTk0RS1qOU8xWURUbThrRGFUVDRDbnNTb3lWOXJHSXV6dkZWNlpQMjdxZjFGWFUy?oc=5",
+   "lang": "it",
+   "category": "news",
+   "published": "2026-12-18T13:21:12.000Z",
+   "found": "2026-12-18T14:40:55.576Z"
+  },
+  {
+   "title": "Pedri en modo navidad: Así domina una bola del árbol",
+   "source": "AS Colombia",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYU9mSUFpRy0zQjdsY2tNU0hJSVdMWTBnSW5jc0tlM050SjZlUThjS2hpNE1DMVRSa3BpbmpHOHNrYjJZbGpsby1qaFVMMHNBXzctRzBra0NWTWI4MFAwZXRYdHlPTGZ6c21nVGxmNExoS2xhdmxoR1diT1dPRTEySTFoWkdwT1IzUXFHc0J2ZkdlWmRPY3dQN9IBrAFBVV95cUxQRFo4WkFDU181eENwSHU4OGhxTXBrVTU4VTVQdXIwT1pMZ2diN0ZzaC1MQWJlbFctZDk1RUd1YmdKdkZIWktpdVRJV09uVkNWSjluODdQSEdVRThqNElnUFNhWWxUTE5MTmFkbm40SGpCNDFqdlFSSUlja0M0ZFlXc2QzZjVibk9pUHhSSUxWVFlhMzRmMVd6QmVoa0xkcWx4X0FtYXRSWktjc0Mx?oc=5",
+   "lang": "es",
+   "category": "news",
+   "published": "2026-12-18T13:13:52.000Z",
+   "found": "2026-12-18T14:40:55.576Z"
+  },
+  {
+   "title": "Pedri ilusiona al FC Barcelona: ¿estará disponible ante la Real Sociedad?",
+   "source": "Sports Illustrated",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX1Z3WnJsU1d6eElsajNKem0xNG5ORVVIM0ZiXzR3allOVUtYTXJ3SVlHaW5paWlrRjJSWUtCZTZIeHJwZkJLV3BsUVJnQUxwV2NFck9zdDZfY1hrSHVGbnRfV2tncWhPZkgwMXVEMUZicFEyWURjV1VWcXVGTy14WjFZRER5R0p5V1M5SUlNdE1sLUs1Y096SG01aw?oc=5",
+   "lang": "es",
+   "category": "news",
+   "published": "2026-12-18T13:09:26.000Z",
+   "found": "2026-12-18T14:40:55.576Z"
+  },
+  {
+   "title": "Pedri & Xavi Espart Back In Barcelona Training For Real Sociedad",
+   "source": "Sportscape Magazine",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYUFGdmdvNDkxOEJXY3AzdGlDdk5rMld4MUk1ZW5sTzlEWVBwMWFTVC1uNUlEcjlpZjI3bW5WODF3YkVGUWlNVmVpblJ6TUVPQlphY2JKUXp3RTVvSE8tdlJFZzh5Y1NmTFlLVk1CMnJSM0lEYWhlV0hMMHZtd2V1aXEtcU1uTTB6c0RWUGJNeE9BVVVI?oc=5",
+   "lang": "en",
+   "category": "news",
+   "published": "2026-12-18T13:07:24.000Z",
+   "found": "2026-12-18T14:40:55.576Z"
+  },
+  {
+   "title": "Hansi Flick : \"Pedri et Xavi Espart sont disponibles\"",
+   "source": "FC Barcelona",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeElNeTNuYlR1T2FYMVRoMHhscVNnM283WjR0bHRHbWVncjVKNHlZSGN0MFc5WEk3Nzg0bTNEZG1nNnczYnBnS24tb3VZalFkdTJkYk1wTVRTbU1kSlNTOGZTWWJMLVNiYlFuZmZvakZ2STNKT24yTEtKcG5lbmJ2RENNUmM4Vlc2dzlPd19yNi0yUXRqRWxCeXkwN1drREdmVks1NlBTem5BRDVNTnhmV2s1a05mcHJGYkprS2dHRlI?oc=5",
+   "lang": "fr",
+   "category": "news",
+   "published": "2026-12-18T12:59:18.000Z",
+   "found": "2026-12-18T14:40:55.576Z"
+  },
+  {
+   "title": "Flick avanza el alta de Pedri y Espart, no ve justa la roja a Cancelo y espera a Lamine en el derbi",
+   "source": "Mundo Deportivo",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNckdsQmlJMEdGSHk3Y3BocEVpRWZwb3luVWpoakE5VzBrQUNKb1oyeC1aMVZ2MEZwZ2dSeVkxRmdJd1dNRkU1cXZ5STI1Tk1KTmMwRVNKNDNYVnMtY1k3elduS2g2Qk1wRmxFYkZjdUhLOVF1UmNPZlB2SmRMMHpQeGdYWFY1NzBtbmtUQkxaYTkyYldLWlNleTBrajkwQ0JraGM3Y0JZaTlWdDBNejVhZEd6cC1TZ3huN1E2Q0dOR0N0RE1Zb0NhN3ZRTUtILV9fRU5mMG42eEJlM2o0bFk4OEk2R1A3S2s?oc=5",
+   "lang": "es",
+   "category": "news",
+   "published": "2026-12-18T12:53:25.000Z",
+   "found": "2026-12-18T14:40:55.576Z"
+  },
+  {
+   "title": "Pedri back in training and pushing to face Real Sociedad",
+   "source": "BeSoccer Livescore",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa2pyNHBjV043RzdqTk9RemJ4UnBfc2s1QWlZME93OVYydGZmSGl2YmhNN3A5WVdPM3BDSWtKRzYwSG0wbnZYVmsxYV9oWF9JZEd6RkhmNmdiVkg3OC1zTTY2SnVBMjZab3pzcF9UMExWTExCamEyYUpCZGtqVFpERFFBb280V3N5cXRySFcybldIM0FiRmlNOQ?oc=5",
+   "lang": "en",
+   "category": "news",
+   "published": "2026-12-18T12:50:15.000Z",
+   "found": "2026-12-18T14:40:55.576Z"
+  },
+  {
+   "title": "Flick confirma a Pedri, Espart y la fecha de vuelta de Lamine",
+   "source": "Jornada Perfecta",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcWw0Nk1Rb29fbFdBM183SFFLVDdYMy1jbWRZb3RJM0g0WjZ1VllWb19uZ0JUQzZlM0gxRXlOSGhvV2xYSmZTWTdmQ0laMEFDMWhtaXZlaU96cUVvWjZyMVBZNG5mTEVleG5pWXVFWmEzd04wWWR2Y1FGcUpoZkJTdVFzOUQxNVBHX2oxSQ?oc=5",
+   "lang": "es",
+   "category": "news",
+   "published": "2026-12-18T12:41:19.000Z",
+   "found": "2026-12-18T14:40:55.576Z"
+  },
+  {
+   "title": "Flick confirme que Pedri et Espart auront du temps de jeu contre la Sociedad",
+   "source": "Tribuna.com",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSEtMVGZqekZFODhtRXdBcVVJM1V6QTlUNG43a2V3bjlEQ2NDYXc5WDlpR3pMY19Gcm5FY296Q1JnMFZNd2tORFhnZEpyUkxuYXh2NFpNTlJPUDR3TXRFOXM5OC14cU0xem5ld1p4cmN3d3FSSkVuQnRkMVNYT1Z5X1RaTGJVc3liajREbmpITy1PekxCTk80QzcteDFXNE5obS1QSUZDRnF5LU1PcmgtcUsyWlZJODDSAbwBQVVfeXFMTXNfOFRFYm9SRGR0QTRiM2tZNG5zRE81VWd1NEZBMmNDT01MMzdDN003MmFwMDVKLWdKamlXWjNkY0RxVFFWWjhWS29GWlRzVndKb2s4bzgwRjJSbmJjSi14X2pwWHg1OHljMlhkVEphazFQeVdVd3B1MWlpWS1CRnFqNkljeXRCYWpndEZlUVhKWmNaakdUbnUxMlJOZG00N3dDYmtEc3BvSkE3UkdMMzBjVy1FTk5NUm5PXzQ?oc=5",
+   "lang": "fr",
+   "category": "news",
+   "published": "2026-12-18T12:38:47.000Z",
+   "found": "2026-12-18T14:40:55.576Z"
+  },
+  {
+   "title": "Pedri completa su segundo entrenamiento con el grupo y entrará en la convocatoria ante la Real",
+   "source": "Eurosport",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQcnJYNUtZa1VFZGk2N3JQMjdibDlTSmVURzNNZmI5VDBIYjJGRTBJN3I3X2lraklZZkxXeVlSNzJUR1g4UndpQTJEWldncm5WX1NyWURQX201aFFMNnZHdGh4UTdnRTkxQVk0RGxCVE4wcnowSFVaaGdPaTBLOFEwdjZnTjRGS1Z1UFNYdV9TRVZIYUY1NFFvcFNqdkJYMU9vZnpURXVMWmpoVE5RZGVMZjJxbXI2TU1Za09tUE9sRi1td29vRUl6aGZuRDlGUDlidFZrUm5kbW5WZHFTcllYTTNxdjVGSS1qSUZ6VGxJZGQ?oc=5",
+   "lang": "es",
+   "category": "news",
+   "published": "2026-12-18T12:38:00.000Z",
+   "found": "2026-12-18T14:40:55.576Z"
+  },
+  {
+   "title": "Lamine Yamal, Pedri and Isco, among the figures of the new Collectibol collection of gold-plated cards",
+   "source": "Demócrata",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNRkZGVS1nNTl5WnRkVTNZU0l5Qm1RR0NiNTR6b0txZ0o2V0lnMXBGMVFXV1FVbzAxZGlEdlJRN1o2Um1kSHN1MGNzcDRwbDRUQk9QdlZQSUduQ1lKU18tMXRONlIzRGoyMzZrUUhnVXhmRkFQb0NTR2VERnlsdjRYMThxbjJXSWxiTkZEamZaOGd1N1J4Mno1bGhPV2F5ZTg1V1UwSDZCcmNUSmFzc0JJOENjN0hwLVJmeEpJQmlZOW04akV1YWtqQjZIWDQ0Y3N6bk5vbnhhYUZsU2l2MUlvOF8xaXRZMUhUNVHSAe8BQVVfeXFMTTVyaHVKQ3JocF9uaXNFeFE1ci1fUlhsOFFVSE9LVktEcTRGYUZUeHJxekFPYTlLWGFKUkJPZFg2NDJPc3drT1dxSE9JSjNNVEVlajRYZlIyOWxSQ1RUbmZUb0V5SmZXZ0t3OW14eHlKSmJjRl9RLWpYSkJxTTl1MGhwUkNvdUxBczBob01nWGZBa09MYkZ6LXBFS1R5X3FrUzQ0NjZqRV9LVGJwM1hxQWd3OEtUeHhiN25EM0dnMU4tZk9rajZOU19OZ0RqTWVXQVBPRDVtNXdZeEVpWUhTTUVYQktxR0xjNnhWWklKRGc?oc=5",
+   "lang": "en",
+   "category": "news",
+   "published": "2026-12-18T12:34:32.000Z",
+   "found": "2026-12-18T14:40:55.576Z"
+  },
+  {
+   "title": "Lamine Yamal, Pedri et Isco, parmi les figures de la nouvelle collection de cartes baignées d’or de Collectibol",
+   "source": "Demócrata",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQdEEtUmMtOF85bzNuT3FFdm5WbUszdC1aNDkycjZmMHZIbVprWERwY2hiQURhdWswWElVZVZRckxlTDUxaUNTUTVuV181Z2hoNUJNX3pGdFJOME0xTmpuZWttNUpxLXFueU1lUE9veV9qUmFIOFVuUDdvQzd3MXZ1bWdpR3VKcWNmWVZpbnAzWmlaU1puQThvNng3MUNIS1duOXVRclNHTm1CMUkzd3Ytd3FTQlQyemVqbjRLa3RWTDFpRDJ1WllEcnBESmtGR19JUzlSTmFyTUdBekJyOTdBQ2FUcElpRGRWOTktTTlpY3BnaVVzd3hr0gH8AUFVX3lxTE1GNlRZSVN6UF9Ta0R6RHFzLXlaNDZDdTdZN2o5eTY0ZXhJZGozMlpOaGRGTHQwMW1rLTZHNTFnaDZKWkRRU2hJRDQtU2p3SkEwSnNqdGFZR1JWVmt2V0tRNFhWMzBvYVRlZFVvaS1HbGx5ZXNKZUFNZi1GR0ptNzdnYkRYNUJ0NU9CQ1RSVTU1RF9aUHowY0dRdDRiN3R3TkRpVjZweWN5WG1sdVZDUnJUMDJ1THM1Mkx6UVZLTEViUFlEVlhCdDdfMXdsWmstWVpLMDBOSDVjNkluZDNMZ21qc2VWZ0txeExzQjhXS2pueG8zVTZTcjNUOWtJeQ?oc=5",
+   "lang": "fr",
+   "category": "news",
+   "published": "2026-12-18T12:34:32.000Z",
+   "found": "2026-12-18T14:40:55.576Z"
+  },
+  {
+   "title": "Lamine Yamal, Pedri e Isco, tra le figure della nuova collezione di carte ricoperte d’oro di Collectibol",
+   "source": "Demócrata",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxObEMtQUhIek5uUS1Ub0VTZXlNaWtPREFnR05CbXFLVVZuSVJKTTFnQW9IazI4QjJnbEdVSXdmMmU3S0RmMjRla2xJN1NnZnVId1lJTVVLNUhRTDBDT1c5RXQ5RkVteEdVOWxIdFM1bDJReVBtcDRGTllfR0JQOFVoci0zQXRXdjZSVGJrMHg5ZUNwcG00NnNhS096UDRfU0pTMUlDVVVKcDZUZEpfdzFnbDVabWF5MzFPaDA3bnlVQjFTLTlxMi1ZVWlXeWJVNWNGZnJtZ0xkZlF1R0RvLVZ0d0plcEI1eUFSMkprSE5JRdIB9AFBVV95cUxOLVVoeTdHRV9fZzZhdmQ3UFBrRGNDOFJXM3luZk9KNzdmYXp1T3FhNlpqU0Z4TnRTY0diUkM2dXYyTGRBcllHdGQwZEdWbGlkenpseFA2akttTVR2QU10VklQcDlTRlpfZWsxcFJpcW1xRWtQUVE4SkdVZFkwb2N1OXp2aS1KbTdZNWlFRmpyUWI3MGhZX2U0eEExVDBrd2RBeGJOVmVrNFJXR1p0c2JEYlFRVERwNDBQWXN5UXdTNUk3cEpiS25PTGkzcmdwbnRNRjdUMXh6WnVpTEZqeWlFTXRSeURzaEVhUzJnNHQxM0x1OWtr?oc=5",
+   "lang": "it",
+   "category": "news",
+   "published": "2026-12-18T12:34:32.000Z",
+   "found": "2026-12-18T14:40:55.576Z"
+  },
+  {
+   "title": "Lamine Yamal, Pedri e Isco, entre as figuras da nova coleção de cartas banhadas a ouro da Collectibol",
+   "source": "Demócrata",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxORVJNS3pjWXhMLXBGUmNia3hsS2NpTnRFSFFQX0FZSm5udFdyUGdERUw2Q0ZxdFlORzktX3JVZUJKUWNzcEtaTFlMMF9Rdk9FeEM3OEtTQTUyRkV2TDNNT3U5LVhWS1dnMXpqMk9hU296UkZWell0c1pYT091WldzTnVEZmdKWGZhcV9uemdxeXJhNTV6Q1VnS3VDaEV6UlRMTGZEZ3ljdVpxemV1RUdQR1lRYlJwN2VscUhtNWRHeC04MFQ1bmdHYS1ZREtBSi1WTlpEb2plTXQ4Y21aYnZaV0dUTU15Q3d5bVHSAe8BQVVfeXFMUFVXX1BKQWhzZjE4d1dPRUwydmdIUUtWakpFX3VFamhoWXlwakJqRHhCZXNqRmNyREV2UEhvZm9aU3A4cXNzNXlmOTQ3TnI3T0w3cVRnQ0p4OUc3SEVYWXhCWHI2c3FBcnRDUS1tdVFCZi13UDNpTUxZOFZqdnJKODdEc2o3SG9NaDNFTU45dFpIRnRiTU5FdUhjTTNyc2hxOW1MRmRaYUpNakw3SklScWpqNjhXWndFZ0VwVEcyeTdTdDE2dWN6aFRZNHFRcHhQUzI3c2RKclVtOV9FUG9iX2RJNXV6NGRkN1NsdXB1dDg?oc=5",
+   "lang": "pt",
+   "category": "news",
+   "published": "2026-12-18T12:34:32.000Z",
+   "found": "2026-12-18T14:40:55.576Z"
+  },
+  {
+   "title": "Flick talks Cancelo, Pedri, Adeyemi, Gordon, Lamine, January transfer plans ahead of Barcelona vs Real Sociedad",
+   "source": "Barca Universal",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTjFPOUJqVVMxTjhocENkOTRjeHJ6WmpxNmdaSUZKTDFVRFR4TVBwaUVuQ0dYNE0ya2ppeG5iRzNGZUxBbFR5UF83N0VGeFVoaXY4X1dkbWh6THJuRURYZndqdVhrdkFaWGpFRVVvZ0FxWExDRkFOTXd4aVF3bjBqTFFhcWUxNUFaVnRCc1ZQMVQwN2pZZFRsNmpTY016YWpPOVRUdHRmLURUaUw2Z3lnbFE0UHB1N1B4OURWTmxLR3A5S19MamRsenI0aHdoclk?oc=5",
+   "lang": "en",
+   "category": "news",
+   "published": "2026-12-18T12:30:06.000Z",
+   "found": "2026-12-18T14:40:55.576Z"
+  },
+  {
+   "title": "Pedri vuelve a entrenarse con sus compañeros",
+   "source": "ABC",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVm51ZWVQMXFCb1ZDQXJWTW9LR3VlZ3NTSFBaSHFBZVl5NlcyRlZ3WDBDTW9BODZTVC0tRmgxamc4N2NVU2NyLU9FUVBLSXc1Ylc5cVFETFJTaXBXVjR0dnM5M2xHT0RvV0pWOXJIOTFlM0J1c2VJNUVOck1IX0FlVzg0R0FKWElILWpDUThmQjZpUG5sYTdV0gGcAUFVX3lxTE5XT1dtRWdXeGtFa0gtdm90cmowdkdjX1c2VlZaR24zZnFUMzJvSFZjOW84S3JsNEpMZnZuYjl1Q1hMaDh3a1BGUjFYdUIxWHpQQ1VGRVlwalhXNjlYYjl5X0ktWEo0UUUwREZiajdmTzdzSVpHT2FxUHdjVFZjN1pDUURlZXBvSlNfd29ablRCWW5sakJyTThONDdBQw?oc=5",
+   "lang": "es",
+   "category": "news",
+   "published": "2026-12-18T12:28:11.000Z",
+   "found": "2026-12-18T14:40:55.576Z"
+  },
+  {
+   "title": "Flick confirma la vuelta de Pedri y Espart, espera a Lamine para el derbi y habla de Cancelo, Adeyemi y Gordon",
+   "source": "FútbolFantasy",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdGRBbS1ST3A1SURBRVRudHhGSVZ3Yk5MZFlPRHdDTEZJd1dsQ3g0RjlyWDFMM1pvYUNjdm9VUDFySzJCLVVfRkJSeDQtOVJUMHEzTFcyU1JOZS1KTjZsQjJGVm1RYzl5dmdCOGxYRjB1Y2V1WTh1LUdCU3c3Y2V4cjNMcHpFVkxKdXhnOThNUVZnQVRIZzYxeVc5Wk5MLU1kbnh3azJfYi1ZWncyakNQYW5WSzVwdVlQSG1zWnRJckhzUjZ1a3FOR2FfNjFCYXBNUWxnaVJjcFVyd3hOemNz0gHkAUFVX3lxTFBNaU1IbkstaXBvRlpnS0FMM3dWbU0xOEpuaEJUTjI4Zy1KeDlvZ3NSNGl5UmJ3V0xGZmtVOU9meE1aMjJTQVZtTk1yNEVBckVDWDBnbXUzS2I1QUVwYUEwR0ZpZ01oYzlhTzV3U1dxVjNjMVNtd0dZWGdOTnh1cXdwclpzQW9DeUdzblA1X3ZNVlNpLUN1VGIxTUNGTWhSa1RaMnFEbkVGZGRXZU9VVDJuclFXeWJLejZBLW9lYWIzMEVOTk9EUFdiRE1ZbU1jNDM0dXkza0lsWHJKUVZqQVFxOVhrZw?oc=5",
+   "lang": "es",
+   "category": "news",
+   "published": "2026-12-18T12:26:37.000Z",
+   "found": "2026-12-18T14:40:55.576Z"
+  },
+  {
+   "title": "Pedri y Espart, OK para la Real Sociedad",
+   "source": "Diario AS",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBra2ZabjRrcDNnRzNaZGlwSHJYckRjQ290TmdVNFh3eXQ4TnNOUmdlVm0tQzNaM0lHVTFtaFhRTlJXNmxtTjlwb0ZtUElkRDJISktkdmdQeGVEVlZtaGNyMGFQdFFYTF9DLVRfRlgyazRsSGc3ZDNrQngyWkTSAZABQVVfeXFMTVY4MkpFaWwxOGVYY05GcVpkMlI3OGlqR3Y1YlRSY1FRSW5rTF9jLXpyUkVMUi0zRkpSNlhWNkhubDdtMmdvckdaLXY0dXJ2elZEb0hhT3ZYT2xOLUhES3BQazN6eVpCcFpyUWNxTjMxNi0tNkhyeGdYLUlRdzRsZnFiYWgzOGVPcEhIRG8tdzgz?oc=5",
+   "lang": "es",
+   "category": "news",
+   "published": "2026-12-18T12:25:54.000Z",
+   "found": "2026-12-18T14:40:55.576Z"
+  },
+  {
+   "title": "Pedri retrouve l’entraînement du Barça avant le choc contre la Real Sociedad, mais un détail reste à régler",
+   "source": "Tribuna.com",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSUJfMXUyUXFlZkxBMUEtWGZoamdrdE5WdkFMMEJLQTMtR19aWHN6VEFIWjU1ZFZ6SlJLcnZLSExVRHA3Tk1jcmdBdjVUSTJIc3JRTHRqbUZ4azd0SE9JdzhyckJhQmRrY19ibUd1MXVHVlU5dzBLSklTQmxsTEdaLWxhM2c2dWFzT3Fxd0pLaW92N2U10gGaAUFVX3lxTE9sSXhXTlF6QzlqMTJKdXdDVXREU2ZjRWZFSGZsWFp3M2dhUklPdnJDckE3Z2JnM0k1MnhrX0QwMEYyY0FQeW51VVQtVklhZzc1MjNSTUNDSER5VGVjSmNBdm5LRHNqYlN3LTdDd1VpNS1vMVlKTGFNVUJCXzNzRjZXLS1YbjRqREJHN01rMUp3bXFqTmszVVdEa2c?oc=5",
+   "lang": "fr",
+   "category": "news",
+   "published": "2026-12-18T12:23:53.000Z",
+   "found": "2026-12-18T14:40:55.576Z"
+  },
+  {
+   "title": "Pedri se entrena con el grupo por segundo día consecutivo",
+   "source": "ABC",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRVFWWGFFN2VVdldXR2xzSXN1ZW45akZxNlB0STI4M19TSGQ1clJpT2szcTh4VThuVDBWYm9nWGt2RG10UzFFLW04OW9RTzk0RkNWRVFndThXdFZ5U3JOY21kYk1WWU0xSHVPa1ZrMDJUc2RKMDJVWUppQWNpNzZ5YmFaMXRHRmxWQTZsSjRONTBLejM3VXJDYllad2stMkRWdV8wRXhSVDXSAagBQVVfeXFMT0VRVlhhRTdlVXZXV0dsc0lzdWVuOWpGcTZQdEkyODNfU0hkNXJSaU9rM3E4eFU4blQwVmJvZ1hrdkRtdFMxRS1tODlvUU85NEZDVkVRZ3U4V3RWeVNyTmNtZGJNVllNMUh1T2tWazAyVHNkSjAyVVlKaUFjaTc2eWJhWjF0R0ZsVkE2bEo0TjUwS3ozN1VyQ2JZWndrLTJEVnVfMEV4UlQ1?oc=5",
+   "lang": "es",
+   "category": "news",
+   "published": "2026-12-18T12:21:36.000Z",
+   "found": "2026-12-18T14:40:55.576Z"
+  },
+  {
+   "title": "El Barcelona recupera a Pedri y Espart contra la Real",
+   "source": "Noticias de Gipuzkoa",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSU1CNEcwdFlsVGVXN3gyTlI5NVRWV2Q2R1lDQUZIMFRPSFFFalFZcGV2TkxibG9tcVAwTVplTHhld28yUmVFZkJscVNyaXdmUnhYZW1ZaEpKQ2VjNVpLQ1hYVXcwMURtdm5XLXNLSjhTRDNzWWVYUXhjRG1qQmE3YVlGZ2YxVnQxVzdlaWM4QTVsWEhTRHFjUDc1M0NxY3k4Q3AyQzViUUd4ZFVrNmFZaXJYemRIU3R1SWNXSmZsUEstQdIBxwFBVV95cUxPbS1nUnRETUhuVlBkWUpYbTN6Q2hmOGE4eHFsRTJNdzJRTDhSSVlxZVJTOGRKMjB1SDFzN255VlgzcXlRbllaQ1VVUlAxeGNzcUlUQ1MyS2dQcVJpblUyLXFDWDNTOEU5LUZLMk5lcmpFNmsxQkJoSjFMQlJsck9JSDM1UkpvOWxNWWpfWTFkd0hYOGROaFhsZTdHQjFTcERlSWRzMkIxMGhMYUQwLUptcEhVM1ZNbVR3NXBEUTZCVDR0VVBOT3FR?oc=5",
+   "lang": "es",
+   "category": "news",
+   "published": "2026-12-18T12:14:02.000Z",
+   "found": "2026-12-18T14:40:55.576Z"
+  },
+  {
+   "title": "Pedri de retour, postule pour le match face à la Real Sociedad",
+   "source": "BeSoccer Livescore",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbE9WcTVPeXQxRDI5OHpXY3ZxaTZGTUwyZlhRRlp1Z09SQlF4LW11TFBkNEsxX3hEQm9jdkljOG1jazhKQ183ZTNmUDY2TlN5MjE4WFdtZXFYOGEwM1N4SFFOcG1iTHJVTUtiQjVwRU91N0xrVUJfZVR6MDJRVXlzX2M5VVh0RHpPTFdEYnRFY3R3TTRoNFlzUmxFd3plMEE?oc=5",
+   "lang": "fr",
+   "category": "news",
+   "published": "2026-12-18T12:12:04.000Z",
+   "found": "2026-12-18T14:40:55.576Z"
+  },
+  {
+   "title": "Flick confirms Pedri and Espart will get game time vs Sociedad",
+   "source": "Tribuna.com",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSmdmZjNjNERydTF6Z0xyZjJGOEdCbmVvQzdtTWdMQ2hxaDljR2hQX2pwVE1LaDBTV1R1cFU3eWNLZm4zTE0tMFowLVZkaXg4SVRfd0FTVVJZdVoyOHFTdWx3eDAxWU90MC1VYnZOb3AwTm0yaTBHdHIxMWZRZWo1SF83SHRTMEgtUFpyZEJUUkJGcmM5dXFMOVNkeTFFdGRKekdrddIBqgFBVV95cUxNZmJXc1RydXNNRGhFVVAxLUx1YlR3bkh2bV83ODhrcDRrR0xZWGdjSHJGRkZXTE00LV9TczNnR1otLUZ1RE9EQmx2a3U4RlNFTm1fSjRrcnRTVjlDZVJ0RFRpR0tBU2pmOWVwekxaUXZSZ0ZmMlRwSDNFQUdMak1hOWg0T2FkeGJZOURNX2VSTVZxb0pJb1d1cnpiRXI4c2tXbFlnTk05UDltZw?oc=5",
+   "lang": "en",
+   "category": "news",
+   "published": "2026-12-18T12:10:39.000Z",
+   "found": "2026-12-18T14:40:55.576Z"
+  },
+  {
+   "title": "Pedri ya se entrena con el grupo y apunta a volver contra la Real Sociedad",
+   "source": "Món Esport",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ05hUUhUbUhLV2ZlQjlUMnZubHpkaDVwaVVMTElMenRaR2Z1QnRKRDJSbTVwMVRnd1JsVXR6eTY0RVB0NlhtcUJ6YWNyeGJNa3dnVm51bHhGYjh0THkyQkJibTk3THJYMkhqQTJFUWZqODE1UlZoMnh4em94N1ZOOTh4SjQ3TE1QQ3FCQTVCN01EeHk4T0pSdFVfUXZKbC10Z1JmRzRhZTVZRExkTXdEdGFn?oc=5",
+   "lang": "es",
+   "category": "news",
+   "published": "2026-12-18T12:00:28.000Z",
+   "found": "2026-12-18T14:40:55.576Z"
+  },
+  {
+   "title": "De Pedri a Lamine Yamal: las estrellas del Barça, protagonistas de la nueva colección de Collectibol",
+   "source": "El Nacional.cat",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOd2tFbWNxbDJRMkRfUHRLMFU3dFBXU0tzOEpaSzh5X1R3VmR3b2c4eVJLeU4zcVZLcWI3NER1WnRxSHc2NXdEcXFaeGc2X0VJNXBWeFl0TzBwM1RaYVRyb3M5dkpQU0dGdHVvcHdlaGpGVzJtVXRVM3FJdDMxcURvaTNEbG95OHJGdV9Tc2xPc1BNU0tXVS1vcFp5c3oweVRtaEpwbHE5aWg4eVA2TEg4eDd1SFEwMnhsT1d1SjBvaThEbmc2T2RSU1RJdk4?oc=5",
+   "lang": "es",
+   "category": "news",
+   "published": "2026-12-18T11:52:53.000Z",
+   "found": "2026-12-18T14:40:55.576Z"
+  },
+  {
+   "title": "Pedri y Vicky López protagonizan la campaña de Navidad de Plátano de Canarias",
+   "source": "IPMARK",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd3BXLTVkMEgwd19zb05FZXZVSUkyOE16MWhHRjViOGdKcEVDR0pCU2VtUnZHOHB2MUdYMjVXaDl3eU5sOVJMZWRrWFlZa0dTZklsWlR1NTZ6VTVmaE5tQ1p2WHhUbnNGcjlzMXNvV05mX1N4UkVJZUFUX282UE03VDVZWDRScTFZVXFwQlRYbkpPUQ?oc=5",
+   "lang": "es",
+   "category": "news",
+   "published": "2026-12-18T11:43:20.000Z",
+   "found": "2026-12-18T14:40:55.576Z"
+  },
+  {
+   "title": "Pedri y Espart apuntan al alta y breve charla de Flick con Raphinha",
+   "source": "Mundo Deportivo",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa0k1Wi1sZ3JkNGNCSFhSX1E1SzZLNzlrWnh1YjR6VThpSllEczF6ekpHM25YUWRobGlabC0tdTZPUGQxazFrU0drUm5oTWUxV2wzSFhGQWEzQ3NPN3VrdFRzeURDUDV3LUVCemFLeF84V0d6bS1LNUpHQUQ1VmVLMFFFMGNRbjg4WlpjWUlqWjJxX0hTbVBjZ2ZBWmlhbElJNHR0WXVQSDJSNS1aM0HSAbsBQVVfeXFMUGpLLTMzdEtiakxkbVo0dVozd2JTd2g2NnpNT2ppc3RkQXFBdHdyU3Z2OE9SSXVQUl81Uk1lakgzaTlVcFFTUzlXRXZ0bFFCcHpJUFV5cHdESW1MNDdweTFPLTNfaGw5NTlaeVhoVTR6a2pMdktaZEc4LXBzeW52T3JUb3c3RjN4T0pKWEk2aXJObS1zXzhRd3NTM1VtWmVBdVNGcFdUMDlWd1k4d0RIZUNmUVZaOWVkVUFkdw?oc=5",
+   "lang": "es",
+   "category": "news",
+   "published": "2026-12-18T11:37:43.000Z",
+   "found": "2026-12-18T14:40:55.576Z"
+  },
+  {
+   "title": "El lado desconocido de Pedri: construye su imperio inmobiliario con dos sociedades y 6,7 millones invertidos",
+   "source": "OkDiario",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZFJDNDZrb3hvdGVKQ3FDamRoQmkwR0dsWUF5ZUlOa2Z4SFNLd21oc1pMYk1qN1hFVldCUklXTG5MbF9PV0JIREwtY2xST3RXb0Y2NUV1UmdrcFhONXdGaEIwamFkRkhZVm93bnBZbEtoelFCaVhOSDAxLWI1MWpIY2VfaXhRTTZDTHNfUFVXeGxXaC1iU2dfSFVteG5sZjR4MnZ2emJiMXB6ajlFczlQamR1WFdPbXl1dnhNZTVTZU5ielRsYlAwS2pB0gHPAUFVX3lxTE1CRVhKeTFSLWpYRHdOam9YTlh4UHNTQnJLb0d6VHYyMWQ1WUQtZDBacUttdllfZDJlWklUeHFKNUxNa0xwMWt0eTFfc0FVa19zS3Qzb3J1bVh6cDNpeVRkLVM5MTlIeEViQUt4alJxMEVuTy1QeVVRSUV1M1p3dTNWVFZ2bExDNTU1UHpSZEFnV0l0TGFMTGtrZzdhaEFXWk9VNHVHamhaMFN0MnA5QlVOU1MwTXNwNEU2NUUwbzNLYlpmQjJqd2RJZFZTcnR4cw?oc=5",
+   "lang": "es",
+   "category": "news",
+   "published": "2026-12-18T11:36:49.000Z",
+   "found": "2026-12-18T14:40:55.576Z"
+  },
+  {
+   "title": "Pedri sumó su segunda sesión con el grupo",
+   "source": "SPORT",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNalplblZpUV9UamJEalpaOXBLVHhXTFpsNFFGM2s3bXdfZ2xaWGNxMWtjRXVqSk4zeGVlcU5KRDJmY1A2MnphZHhJRmdsMThmb241MnQzT0lVTXQwUXlwa3V1cGhuckh5RzVmZFdCQ1Z6bXE2bVVtQ0RIZnhZVV8tM2xPV0V3ZS1WRGlZVXNqSW95aWVObk81b9IBmAFBVV95cUxPTlFuUkVMdkxsSUlTTDkxa1ZNRFBWVHdiT1FHM1J5YmVCbHN0RFpCVUZ1NVFzdDlkXzRFcUFnSGVRcXlHSFZqeldIaEZiZnRRQWFnMmdQNjVDUXBpcHQ5VXB0RUhhaUV4TkN1TjNzTEIxNkRPU09jMTJ2Tl9QYUlZOEdhcTFXR3NjdnRlaUg2TjZzZjJoSkUycQ?oc=5",
+   "lang": "es",
+   "category": "news",
+   "published": "2026-12-18T11:32:48.000Z",
+   "found": "2026-12-18T14:40:55.576Z"
+  },
+  {
+   "title": "Flick anuncia el regreso de Pedri y Xavi Espart: \"Están de vuelta\"",
+   "source": "Cadena SER",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORkt6Q3ZBaDMtOG9vX3lYb09vNnIzQkxhSF9SbU9PX0lkOW1ZOWFRMW96Szgwb3hjNk1obGMxUmpLQlBnTmMzY2RFUUdsZmlKcTZ6RVV3Qkc2Y2Y4Zzh0T0VaSGhUSFF5RExzV0xfbWlrQWdCTzV1QW4xWWxVZHZmOHNDeDVPaE4wamtITy1leFN4STB3N2N2WUstaDhWWWEtT2M5LXpWNW9rcEN3aHhMSTRWRGRxaXZy0gHMAUFVX3lxTE5xSGZYMnNLNG1RVEVqWi1EUzhHVUFrY0pGbHgyMGd3cHBCaDFxend3aF9COEJjQU9fQkpDOHVZY0NXNXFrWnpPOXV4bDJvbm1aSkluQ18wc2xRN1BRUE5UaS1ITVFhTm5LX3NFS0Z6QXdRQUJTWDFuTWVOcnFaZWtfd0xHTVd4cDlac3Vjc2NIR1pBWlYyZVBDOFhTN1B5dWdMV2ViamhJWUNNalRuMDRtRjFsMFV4eEFUeHNydW1HcGg1VFk2Qzl1dHFmdg?oc=5",
+   "lang": "es",
+   "category": "news",
+   "published": "2026-12-18T11:26:20.000Z",
+   "found": "2026-12-18T14:40:55.576Z"
+  },
+  {
+   "title": "Pedri y Xavi Espart, listos para jugar contra la Real Sociedad",
+   "source": "MARCA",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVlkzYWhsSGFUMHc5d1E3eXRNQVhyem9fNWZ6dzZvVGRoNGx0cmtaWVF2UGluZ1o0cWZPaTh4bGw2bTY0M2R5cDVZajZmSVpNdHRUb00yNjlzODFCUTFvWFNPYi1JTFk3SEhZaWxtRm82aDlzNGRrOU91cXl4blN2MHJtMnhDUThKd0tjS2pKT0xKYnNnMFhEaUl6QUxhd1950gGgAUFVX3lxTE5JUkRWbUdyLWJ6c2pWRG5zSFpUM3hYNlFiQk1YR3lXaWk1c09JYWVxakNBaWQ0SVhOTDlsZjU1MlFtWWo3VXdhbzFGYTgzY2JUZlpjS2tSWmhzUlphY2NKWnNfR19nTE9jUkU5eDljMUJua3dsM0xadnZaVmNoWXNTVmw5LXJDU3I0VXFSaThhU0ZoSGZHUExBZWhXZHNCNzg?oc=5",
+   "lang": "es",
+   "category": "news",
+   "published": "2026-12-18T11:23:07.000Z",
+   "found": "2026-12-18T14:40:55.576Z"
+  },
+  {
+   "title": "Barcelona: Pedri treina, Yamal aponta a 2 de janeiro",
+   "source": "diadejogo.pt",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOGdybDBiMkFBU3lQY2xkb1o5NWduWlZUc2Vkc21iWWR6Q1dPWDZYUjJONjRzNTE4cW9ncXlHdUZzYzFDNHNldkhmeTBJX09yU3lRUnlKMS16blF6Y09qLXJpUjNUb2FWRUtmdzBpU3Z2VkROZFJfSnlJaVdfRkRGNGEtQXdNTVRpMDFBaE9waFFyTTBHcWRYRmRqdw?oc=5",
+   "lang": "pt",
+   "category": "news",
+   "published": "2026-12-18T11:16:52.000Z",
+   "found": "2026-12-18T14:40:55.576Z"
+  },
+  {
+   "title": "Pedri y Espart, dos buenas noticias para el Barça de Flick",
+   "source": "SPORT",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORnJ0cWFpMXpkdl9tNjcyekRXM3lZWUlBUTBRUzFaX05HaUR0eGcwUmYzNEtoREpFQnBtcUNhZ2pOQkJfSkZSWFE3Z2paY2J5LWNVam5qT2NKYU1FZG9pejZ0ZF96Tm5uM2owcnhzZkJGV2pKVnJXZFFSb3EwcnJER3BXdGIzenZzajJodjhvWTByR2EtUzV2MC1neDHSAZwBQVVfeXFMTlIwQ2t1by1DaWJqREhMUWF2azlFOGZDUTNDQnh6WDJpNzE3ZU93dWs4Uk5aelFBS25PdjdoaTQycHBuVS1FMlZucHAwTW9tZThJQnN3TFByWGdzZ1hMT004NnJ1bmVwUElhSktnOFJxRU1lUWRwNGliN1Z4aTJHbFVEeURQejhhODZZUXNGby1GRXdaRC1OenUxOU96?oc=5",
+   "lang": "es",
+   "category": "news",
+   "published": "2026-12-18T11:09:30.000Z",
+   "found": "2026-12-18T14:40:55.576Z"
+  },
+  {
+   "title": "Pedri return leaves Hansi Flick with three-way decision at Barcelona",
+   "source": "AfricaSoccer.com",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQY1BDME5aQ1I4VFllTjFIS0J0dGd5bWpjZWlDSnUzVXBYTUtNMVV2dXhfaDlQM3ZHNzk5SzJDQ21Vc2NWcDJmdDhxRXEwOHFxZXhiN0x2eVZ5SE91WEJEU1BOTk5rTjc0cm5sRUlDR1pFaVhWWGxSYWFKcDVCUlZWalU4ZnUwRHZsNEJKV21BTVBVX2NXanl3Tlh3?oc=5",
+   "lang": "en",
+   "category": "news",
+   "published": "2026-12-18T11:06:53.000Z",
+   "found": "2026-12-18T14:40:55.576Z"
+  },
+  {
+   "title": "Pedri y Xavi Espart repiten con el grupo",
+   "source": "FútbolFantasy",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYThyWVJtNHM5WXVKelgzZ2ZKRjVtYkRTbGc0LS00VDRVTlRGMjE1aHVWU1VWTzBORnZ4aUJCTmNocV9XRzRmcHZYZ3pLd2dtczBOVWdNcUxRUGpJZktUWF91Ymk0bFIxc0tfQXIzaVVSbE5haTVRWnFNYkVFUlNYTGUxbDdfdUxmUGZmREVySzA5dHJYd1VzYWRIWnh0UDNKWnFSTV9yZWJjcnVGTnlEb3B0Z0pvNkpsZWgxTGVHcjdjRkXSAcgBQVVfeXFMTlNfWmdxZGNnb2FfSGlxdmY1Sl9EeDJDQWxsNTNVb1dJUU9iMUhMZk43N2hSdk5iV196NWZ6ZHQ1VmlObWtpbEpUM0V6VlhMMVdUX2FUY0NKZC1WT3lEMFJtWGl3R1ZJeEhyX3pTSFFaNEtqUFYtSFhPd182NzRIMERHY1E5VEdBa2RXUEZ3akM4Rkl4Sm93WXdhcWFIcFhyeW9TTlg4TFlPU1paWEtkcGlnZGFhbEN6SDZTSXdoLXh2U0tpMW5qck4?oc=5",
+   "lang": "es",
+   "category": "news",
+   "published": "2026-12-18T10:48:49.000Z",
+   "found": "2026-12-18T14:40:55.576Z"
+  },
+  {
+   "title": "Pedri apunta a la Real Sociedad",
+   "source": "SPORT",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxON2JmNzlZREFHeXBHb3JiSWFLX29ROHZ1M3dOX25FbTVadWRYTF9RYkNaTEZDWi1OQUowcWdHZmQ2UTNicnFyblNNQWl4RTM1UEd2OW1hcUZfVDJKWW1EMFlLQXdKcGlQT3JKRm1ha05BNjdodlJ2VHBoR1NnMGprYdIBgAFBVV95cUxNd1hreVFYOVhHNXJZN3NyUHVoQzRieVNHWFRnWEI1dzJwNlNjVXR3ZGprWEJHUW5RLWNHWnZnMzVyQVVkTnRqeEF5NjBjY25TVTZYbkdvU2E2U2VvdUZNQ3NEd1NYd3FUUUVtSC1HeEY5YWRLYXUwd1RRaS1JQlh2UA?oc=5",
+   "lang": "es",
+   "category": "news",
+   "published": "2026-12-18T10:39:51.000Z",
+   "found": "2026-12-18T14:40:55.576Z"
+  },
+  {
+   "title": "FC Barcelona News: 18 December 2026; Preparations begin for Real Sociedad, Pedri returns to training",
+   "source": "Barca Blaugranes",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMDY5MnZHUjdNSkhaM1JCN3U2STJXQUkxTjg5dS0zbkxSak9HWHZjSEVkdUNONnpTdGFNSVVQSUNUTGtaUW1zc3JEOW9WeUdBeFhyY2JlY19uT0NBZmo0U3dMcFRnLUNSZjJsOWdPa3hOSG1uSjcxYTZvNW1icm5HNlJnZ0dRdnVXTF9OYVRvVE1CUHdCSzdRSWo1aTZGZGQtY25ld21NYkRsZVhPOUlOVzJnT0dLTExPQzhpWl9QTjd3X0hSY24wb1lnMEVoRTZLX3hnTnJYZUdVbHdn?oc=5",
+   "lang": "en",
+   "category": "news",
+   "published": "2026-12-18T10:00:00.000Z",
+   "found": "2026-12-18T14:40:55.576Z"
+  },
+  {
+   "title": "Pedri, sobre los lujos que se puede permitir como futbolista: \"Prefiero mantener mis costumbres\"",
+   "source": "El Nacional.cat",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNT3VXTHpUQTBpc1l4UVdJU0g1T29NNlk0MkV3ckc3MXc1MWlKZ0Z1QnotRGNZOE9TcUdTaE1rbUgxal9NVVRrX1lzSWwzZGM4OVh6NUlvcEstcEFORDA1TDg1dmxMV2Y0ZHFieWxpVE1yS1p4Z0VENkg1cVBsVXVIbXp2dXl3LWE1azJ1MlFFYTlLZmJlZUNYQjJMX2szcjlDNXVxRjZTeF93clVVVUJ6LWNRNmRZc0FFUk1ZdmlEU0NSbjMzWVpfTXl0UU9IWmpZQ3YwVGFUczFaZTA?oc=5",
+   "lang": "es",
+   "category": "news",
+   "published": "2026-12-18T09:50:00.000Z",
+   "found": "2026-12-18T14:40:55.576Z"
+  },
   {
    "title": "Le retour de Pedri se précise avant la Real Sociedad",
    "source": "barca-actu.fr",
@@ -36,6 +441,15 @@
    "category": "news",
    "published": "2026-12-18T04:30:00.000Z",
    "found": "2026-12-18T07:51:54.900Z"
+  },
+  {
+   "title": "Hansi Flick: \"Pedri y Xavi Espart están disponibles\"",
+   "source": "FC Barcelona",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaE9NX1R1Wjl0Sm9UbU1rM3RmSGNGblVKQm1KVlFFbnoyY3Zjbm92NC01WUpMaklzczY2bDNtdUxGXzJESVVqVEJXZVQ5V0kxRzA1TUFWVGFlSnVLVG43OGFlV056anQ3Q1JyN29JX1lpa1hPLVgyZXJ1bzlFNEJrMTY3ZmpuRkNaaHdwNk1TZVIxd05XdjJHYmx1ZHAxRDRTQmZNRDlHYnZxd3hNSEw1ZGYyQzV6cUJv?oc=5",
+   "lang": "es",
+   "category": "news",
+   "published": "2026-12-18T03:24:00.000Z",
+   "found": "2026-12-18T14:40:55.576Z"
   },
   {
    "title": "PEDRI BACK with the group | FC Barcelona Training 🔵🔴",
@@ -990,6 +1404,15 @@
    "category": "news",
    "published": "2026-12-15T08:40:00.000Z",
    "found": "2026-12-15T16:56:24.797Z"
+  },
+  {
+   "title": "Pedri - Todos los goles",
+   "source": "Transfermarkt",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BSWVRNHZidWxDMWFQV2xMYWRfMTNldFh4MHo4OHd1czdySEx4ZlU0RS0xODRWeERTeGZzMUNGbVozS0dieHl6bmdLemJqVHNfak5FVm52V1hqM1U4dGhCeTJ2OEx6RFF2dUE?oc=5",
+   "lang": "es",
+   "category": "news",
+   "published": "2026-12-15T08:00:00.000Z",
+   "found": "2026-12-18T14:40:55.576Z"
   },
   {
    "title": "Barcelona encara o Real Zaragoza pela Copa do Rei sem Pedri e Yamal",
@@ -6776,429 +7199,6 @@
    "lang": "en",
    "category": "news",
    "published": "2026-12-06T11:32:00.000Z",
-   "found": "2026-12-06T17:39:37.585Z"
-  },
-  {
-   "title": "Máxima preocupación por Pedri: el Barça confirma sus temores en un parte médico",
-   "source": "Estadio Deportivo",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZmlLREpCR0pmdm9RelZfYmQ0TExaRXJPcWdSWHdMVFdkV3J4M1F4aV9tU18xYnl5RGlLcENYdHhGcG9BV3RUeUMxcUpIQ1paN0tyWkh0RUNxNm91UzhzMWZ2Yks3eGp1eXFPUm45eDM2STFMV2doS2JQbEU5ZHUwSlU5eGMwSVhsOXUxUTFxVVoyUXNsX2lEZ0w1VUZaZHVIb0t1X3lWZHZzZ1lhdjdhSFVQWjFNbEJYU1J1c1lpNWZ1SmJteExUNmwyWFU2U0FNVmhKX3oxZ1J6MEwzRmU0?oc=5",
-   "lang": "es",
-   "category": "news",
-   "published": "2026-12-06T11:30:46.000Z",
-   "found": "2026-12-12T08:36:09.133Z"
-  },
-  {
-   "title": "Barca face anxious wait as Pedri suffers fresh injury scare",
-   "source": "BeSoccer Livescore",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaDkxQWw3YVlxU3RWQnNrc0VaX1hLUjlNaTdBUFpBWXNJT0IyZTlZRXJwVkxXNTc4aWVUUGQ3M084UXZXRFFfbktVMmZpcmhvR3B2cVFhbVFzaHhFdlRkQUE1Tl95aVRJQXh1UElkd1VFZzZmNXJFMTE5ZXUxXy1IbDFFc1BrX0hiYlRyZDNSalBUTHZ4cjlfb0U1LU8?oc=5",
-   "lang": "en",
-   "category": "news",
-   "published": "2026-12-06T11:28:08.000Z",
-   "found": "2026-12-06T17:39:37.585Z"
-  },
-  {
-   "title": "Pedri, ahora sí, desmiente la teoría de Luis de la Fuente y le cambia los planes para la Eurocopa",
-   "source": "El Nacional.cat",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLVM0di1hN3hsb0tzbE5IWG1GcXhVQmVKMEIyY09mS0s2Yk55cGhjMkkyeERkQm9WRC1YYTlWdlA3WG1ScDZ6a21vSHNVRzc1bnREQm5yWldEMnA2aFVEYlI5dmRPdG5wUkVuZFNuM1p5NzZRNHhlWHU3S2FiUGdoaG5JSndjRG1SWkk2SkVOQUU4SVRTbktsbktwc1JWVlZKejJ4M1gtVEhRSlRuaWpPMGp4X012bnc2Z05wX0EtVQ?oc=5",
-   "lang": "es",
-   "category": "news",
-   "published": "2026-12-06T11:00:00.000Z",
-   "found": "2026-12-06T17:39:37.585Z"
-  },
-  {
-   "title": "🚨 Pedri lesionado falha o Barça-Manchester City",
-   "source": "OneFootball",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa19HMHVyRlkxX1h1Qkx2a3FzQ2t2WVBJZDJYMlNhdUJIRURlUTdvRk4zWERmM0xvZEgwMUtZU215cXNCV18zOUtSQ2FQb0xPWWpnMnR0N2hkeXVVTnQtYWZLclB3dG5taHphNDVPalNHQklYUDkzR0hYUVBaN1ByZjBPaEE5QUo0ZVRWSTBOMHliYjMyMTJvSA?oc=5",
-   "lang": "pt",
-   "category": "news",
-   "published": "2026-12-06T11:00:00.000Z",
-   "found": "2026-12-06T17:39:37.585Z"
-  },
-  {
-   "title": "Pedri facing fitness test ahead of Manchester City showdown",
-   "source": "Diario AS",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTmRoTjhNRlNnVHlMbjlJTzF0OFVxWDVKUVo4U1lWdllEaGNxQll3d0JqelBrY0dZTmFpbTNNSWdfcXFUWkZncEpQVWtma2xfSEtnRmkwS0NLbnJxczFkZGJaS1liOFNTUEZWbzh1ekNuUFpfNGZHZ3hPbWltZGRiYlhmb2k3VFJsOVNhX2tOQTZzN2VhRjB6cUktc9IBrwFBVV95cUxOdWZxRVB4Ykk4dXpweVRJZWVTR1QzZ05VanktMVNveFBmRkx4U3ZBTzdSTGc5SHNKclUxWDVqMHhaQnpOSHZsR21tUE82cUNTSEozSGJENXFFMHQ3aG11c3puVnAzbFVjTTBWU3YwbUt5Qk1OaVB4Q2sxU3JfOERvbmRQR0JtekVmOU94cE1CX1poQ3M2YWJoa2NNZFM5NTk4LWFleDhDa01wckg5NkNZ?oc=5",
-   "lang": "en",
-   "category": "news",
-   "published": "2026-12-06T10:42:45.000Z",
-   "found": "2026-12-06T17:39:37.585Z"
-  },
-  {
-   "title": "Barcelona espera pruebas médicas de Pedri antes del duelo ante Manchester City",
-   "source": "Diario Ahora",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWU11YU0zWFhiYkMwVGtLSkI1dnJOTE5rX0drUktTcTFoejVYYXNvYUF5SlV6aVE3X1pZMThzZkRuRHhTVnVid0xMbjFZbHZtSEF6WmJHSXFwQ3JLdGNJYU5hVFdhSXlONVZjenhfOTJOQldoaklad0VXbXFSMjV5bU5HUQ?oc=5",
-   "lang": "es",
-   "category": "news",
-   "published": "2026-12-06T10:34:33.000Z",
-   "found": "2026-12-06T17:39:37.585Z"
-  },
-  {
-   "title": "Inquietud con Pedri",
-   "source": "MARCA",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1jTkRLRmZnTTJLYVA4dkR5RUV1Y3prZl9PRTY3MDJ5MVNyYWw3c2lEelZ3aDQzblYtaUJPQk83Z2JZLURmM0RrZXgwWUpZTHRQbjQyTWN5Znd1V3NVT2FOWnNNUWFSaU9NMF8tOFNyeWNKNnBuUVVoM2d30gF6QVVfeXFMT1F3VzFNSENQZmtVRFd0dHFVUmdrVWhjZV9DcVZmLWZWUEJUcDZXQ3dkaTdUdERpMkhra1Z0bnJKZFF6cUVvZi1EZTdhRWtjclRfSWJ2OFJiUml4bDctdDliWmZtS0VsUEVKSTRWSUYxU2dmUzV5QmpnRVE?oc=5",
-   "lang": "es",
-   "category": "news",
-   "published": "2026-12-06T10:21:02.000Z",
-   "found": "2026-12-06T17:39:37.585Z"
-  },
-  {
-   "title": "Barça : Un premier verdict pas rassurant pour Pedri",
-   "source": "Footeo News",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVG5BQTJlbktKMHJPUDlIWlBsTVMwbHcyUl9ERWtHMjR0RzRRUkFFZG95RExRdXRNemhsMDRYZ0pmMkxrcWZPZlFVQ2F0UXdPbXpJbXRxQnA5NmpQRDNucmZ4anZfUVJRWXBuTzk1RmVSRk82aEJDU0FMakhVOEh0UDRtdWQ1eWQyNWFGbm9JRE50aktP?oc=5",
-   "lang": "fr",
-   "category": "news",
-   "published": "2026-12-06T10:20:00.000Z",
-   "found": "2026-12-06T17:39:37.585Z"
-  },
-  {
-   "title": "Barcelona wait on Pedri thigh tests 48 hours before Man City Champions League tie",
-   "source": "懂球帝",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ZWWZuckRXa1VWWFVkYlNWemQzcGZlMUluNlpVZ0ZwNTBGV1VYd0tPNEd1bnJwTUMwTW40RENkZWhYaC1fZnFld1VFV3NKMmc?oc=5",
-   "lang": "en",
-   "category": "news",
-   "published": "2026-12-06T10:19:00.000Z",
-   "found": "2026-12-06T23:55:56.223Z"
-  },
-  {
-   "title": "Pedri renova com Barcelona até 2026 e fica com cláusula de rescisão de 1.000 ME",
-   "source": "RTP",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWWtmbVVGaG1uZENCdEFVbllYWFdxbnhXOG81dGR1MDRvY192Rk9hQWRkaU9pS1ZLWUp1dk1sOG12NU42emVQekYxeDRWYmtYS21HNlJ4X0piSkNGMmx3NDRuQWpaZlZoa1pKM204MTg4dTZQcWM4UUdrV2ZCNkRkSHRSWjhoTmF0WWhnM2F2ZzhSRVdVa1phaGl2Ym1TbGd4ckxObjVWcWxQUHg0N2k1X2xoNWxhNmlCb09XTWpvbDVRSXdpNGVvRHQ5ZDNfQVJTQ1huaQ?oc=5",
-   "lang": "pt",
-   "category": "news",
-   "published": "2026-12-06T10:14:17.000Z",
-   "found": "2026-12-06T17:39:37.585Z"
-  },
-  {
-   "title": "FC Barcelone : inquiétude pour Pedri et Cancelo",
-   "source": "AfricaFootUnited",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcTE0R3NsTFR5eVhleHF0WnpnaTBNUjBGWkxHcW1Ud3BoY2VaM2Z1WHRkZlJQejBPa1AtTXRLNmtMVTVZaXR1cElzMy05eHpIcEh3elNMMW15Qm1peXB2ZW12ZjJmTllHVTRTWkVwSWxnUVNIbks5WTNLU29mX3RGNw?oc=5",
-   "lang": "fr",
-   "category": "news",
-   "published": "2026-12-06T10:07:44.000Z",
-   "found": "2026-12-06T17:39:37.585Z"
-  },
-  {
-   "title": "Barcelona monitoring Pedri’s fitness",
-   "source": "Mundo Deportivo",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbXRuRE9xVDhXNWVBbExnWU11M0VkamcwU0FvNHJXUXBFazJHTjhaNVQ5NU1OYS1BOWZOalJGbUdadWhiVl9lMkdqMVdnd2hkVVNQOUF2NXRxREZZMGI4VlpjSl9PV0FyZGdMNkRGcmFSR3dMQXBNT2dfaVMtZGhYQ2FDQ0k5NEFMT3pmM2JqT19CaEJYby1zX1JsTHBrdmZnOFJaLWZBVEbSAagBQVVfeXFMUG10bkRPcVQ4VzVlQWxMZ1lNdTNFZGpnMFNBbzRyV1FwRWsyR044WjVUOTVNTmEtQTlmTmpSRm1HWnVoYlZfZTJHajFXZ3doZFVTUDlBdjV0cURGWTBiOFZaY0pfT1dBcmRnTDZERnJhUkd3TEFwTU9nX2lTLWRoWENhQ0NJOTRBTE96ZjNiak9fQmhCWG8tc19SbExwa3ZmZzhSWi1mQVRG?oc=5",
-   "lang": "en",
-   "category": "news",
-   "published": "2026-12-06T10:01:29.000Z",
-   "found": "2026-12-06T17:39:37.585Z"
-  },
-  {
-   "title": "Barça : inquiétude pour Pedri",
-   "source": "Maxifoot",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE85bzVOQkRsc1Z3bHJjVk1OTWRfUUc2UlE0Tk00cWw3Z0N2UzFBcE51Q0Y3N3NMRnhlWm04aF85LVFHelBEd2ttNFV4dkNCVEN1cmtrTno4NXpYU2RPcVlmODI0TFlHWk80YnNaSzJUZFNSRkFKYjRB?oc=5",
-   "lang": "fr",
-   "category": "news",
-   "published": "2026-12-06T09:56:00.000Z",
-   "found": "2026-12-06T17:39:37.585Z"
-  },
-  {
-   "title": "Joao Cancelo joins Pedri as an injury doubt for Barcelona’s Champions League tie with Man City",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObHdpTXNlTDJFeXM0Z2VCVjJsTHh1ZFM5dE1LRTV4emljQ0Y2NmFXRzRrLW50VjdDQklkUTR6bS1kNkc5NXY0QkxNek80SzhSeHc2MXI5UHd4aF9ucmU4TWZ1SFJUTEJYQ0VxQm5ORFJuRnBHdElLdTluMktvNUdjTWdMSzFKSGxfNm5ac1d4TEU?oc=5",
-   "lang": "es",
-   "category": "news",
-   "published": "2026-12-06T09:48:17.000Z",
-   "found": "2026-12-06T17:39:37.585Z"
-  },
-  {
-   "title": "Pedri faces tests on right thigh pain before Barcelona's Manchester City clash",
-   "source": "懂球帝",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5iV2lpSHNXSHBuZWx4MkVFNVBnTVdTUW1USVFWSDNvTVFaOEtDMjVqSFZya3kta3B3T0ViOVl6aWR5Q2dYQktZZEtSc0hlbzg?oc=5",
-   "lang": "en",
-   "category": "news",
-   "published": "2026-12-06T09:04:00.000Z",
-   "found": "2026-12-07T06:38:12.234Z"
-  },
-  {
-   "title": "Lesión de Pedri: qué le pasa, qué lesión tiene y cuánto tiempo estará de baja con el Barça",
-   "source": "El Nacional.cat",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOUxtWHhrazFYUmJibXVMWEt3eGp3SlVtUUxkbXIwU0VSc1loWkFUcjNwcU5ZRDFBY19xZG1udzBCajE1Mk5CNEZHd3EtVVBlbHpwSWVUdUU3dnI1amlacVVtWm5YZ3pwN2EzSnJVWjk0cGtwLWhHcXhveXc4WE11Q2ZzemQwS0RIT29LdlVrSE55aks3ZGdJUkY0eEpwb0dYR2hEODlUVGlIaFJ5WFVLZTFSMllXQU9fNWc?oc=5",
-   "lang": "es",
-   "category": "news",
-   "published": "2026-12-06T08:47:00.000Z",
-   "found": "2026-12-06T17:39:37.585Z"
-  },
-  {
-   "title": "Le Barça attend les examens de Pedri avant Manchester City",
-   "source": "barca-actu.fr",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBvenIxYlUtam9lVDhMZE5FRXJURDdZV0RkQTdETEVvQURjSF8zdkpMLUsxSk1lV3phSUhhM2EtYzU2c0F2X2dEc1ByZlFmRDN1a0dVN21yN2pWSXlSRkZWcjZSTnh2Q0Rhd2FkUnlB?oc=5",
-   "lang": "fr",
-   "category": "news",
-   "published": "2026-12-06T08:39:00.000Z",
-   "found": "2026-12-06T17:39:37.585Z"
-  },
-  {
-   "title": "Il Barcellona perde anche Cancelo e Pedri: oggi nuovi esami dopo i problemi fisici",
-   "source": "Alfredo Pedullà",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOY3c3Y0ZIWTRyeDhOZTh3YmhrbWpuVVd6NHZrckg0aFhJR0l4YS01VjA1X0FXRkJaaVNyNERCcnZ3ZlZXWVFpRkJRbUlXd3Q4RXF4N1hSSDN5NDNuTk1CX3V6RXZqVTA1WmtqQjA1c1JRek9pWmJ4dGctSm4tZk11cUlJLTZtb2hiQVZyODYwTWhjSjRVRVh6Z29xMUlnSnBGcE5WYVYxMEUyakgwUE5BbUttOA?oc=5",
-   "lang": "it",
-   "category": "news",
-   "published": "2026-12-06T08:38:44.000Z",
-   "found": "2026-12-06T17:39:37.585Z"
-  },
-  {
-   "title": "Pedri sente desconforto na coxa e será examinado",
-   "source": "Tu Futbolero",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNX3RKZVlnbWdGTHJtZm1tV2l4OTUwTzVoNUFWRC1Zbi1LWk50U0ZkN1VpUnI0RU90QTFfYkdYdS14RHVrdHlYRmJUcGlaejVueXdBdUlxUlpwV2x0UGM1cUx4ZWdIbTZHTlExU2kwMUNYc0JaRFE1dnhuaXFsR1FteTgtXzFzMGwxaHV6YXV5UDNGak16M2FXY1h3RQ?oc=5",
-   "lang": "pt",
-   "category": "news",
-   "published": "2026-12-06T08:34:58.000Z",
-   "found": "2026-12-06T17:39:37.585Z"
-  },
-  {
-   "title": "Pedri pulls up with thigh discomfort, medical check Sunday",
-   "source": "Tu Futbolero",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORFhISVd3NWlNRWJ6WnFuLVk4ajZkRVhSOG5CYlNzNkNQRi12MWV5MzdGVXVscmhMdWFUTlpUbTRDV1E3MjFfd01SazlNb3I4ZnV4OGFudlZBWU1Kdm9uMEJ3T1dNTWNnUHJVM1JQWmZwVzRVcnlVUTBvbVU5SmlZb1E5Q2R6X3hoeEJPT1FxU0lkSUg5OXh5ZDRGU1l2RmV2S2c?oc=5",
-   "lang": "en",
-   "category": "news",
-   "published": "2026-12-06T08:34:57.000Z",
-   "found": "2026-12-06T17:39:37.585Z"
-  },
-  {
-   "title": "Pedri gêné à la cuisse, examen médical dimanche",
-   "source": "Tu Futbolero",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNd3pENm5teDdYMVFlOG44RWFGMy1QcWo4S0UwV2tJZHVvZFVBMk5JMzRVOUptb3VpQjBYenFVTURQVDZnakNBRmpnU1pvRnBwb2lNaGtQZkdRNHpVMmdueVl0TjJFZzY3NTh4RWN0OFI0ZVFRMl9QYmxfSmJVVmg2VGRDSkltWk1aOHlTdkl5UnZqSEJLQ0t2VjBsaw?oc=5",
-   "lang": "fr",
-   "category": "news",
-   "published": "2026-12-06T08:34:57.000Z",
-   "found": "2026-12-06T17:39:37.585Z"
-  },
-  {
-   "title": "Pedri sale con molestias en el muslo y será examinado",
-   "source": "Tu Futbolero",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOd0J1Q2t3d2FhUUFIZTJzOWtjUF9OU19qV2twS180Q2owcUhxa3MtbFdxV1FucVhUQUE4N1VNUUdZa0dwZHI2RXpDTHphS0ZMV3YwaFlWWXdSR3p4ZFBSZS1jMGVaUHVBOHFHZ2NVMW9md29zbm13V1VRNHo0X2RRYUJ5OWplcC1BVkpQM3lKWElWc1FnVlpmVFB6Zi13b3M?oc=5",
-   "lang": "es",
-   "category": "news",
-   "published": "2026-12-06T08:34:56.000Z",
-   "found": "2026-12-06T17:39:37.585Z"
-  },
-  {
-   "title": "Pedri, fastidio alla coscia: domenica gli esami",
-   "source": "Tu Futbolero",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSE5HVlBzQjA1MmxOSDFMd0FXTkg3MExYSVhFanRLSVozeXVrSUlYOUoxU0hpSVRKMmpUd1EweVBYOXBVTnJrZ01jVUdydGF4dmN5VjNMMElfM1BvNGlvekk2M1dPZzlPSlZzcmVhOFN5YTIyRVNxQzlaNEtLd01BMTk0NnVLX0VGQ25BdGNBTUNtZndSWXc?oc=5",
-   "lang": "it",
-   "category": "news",
-   "published": "2026-12-06T08:32:52.000Z",
-   "found": "2026-12-06T17:39:37.585Z"
-  },
-  {
-   "title": "Barça : premier verdict pour la blessure de Pedri, gros coup dur avant Manchester City",
-   "source": "Onze Mondial",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdm5memVpekM4TEZ1S3h6NERjdkFHSGh1LWZISWxkQ0dXY0FjaUhJRGhfN2oxYVVJQ2JXamhwTC03XzV1bkZqTHVGS2ItdUd0dmZwOFROcEtCYXd0cjJfRXdIMV84YnBzN2wxQXVDSjNGRWE0UmZTS3BXd2Zzb2loY28zYWhSSGotTXVxWDBydlJIZERFU3VEZmMxWjRVdGx3SUNVR1hxRXhCZDlyS2hpMl8xYUJEcklVOWt5VHhGREhidw?oc=5",
-   "lang": "fr",
-   "category": "news",
-   "published": "2026-12-06T08:27:00.000Z",
-   "found": "2026-12-06T17:39:37.585Z"
-  },
-  {
-   "title": "Barça: concern for Pedri and João Cancelo",
-   "source": "French Football Weekly",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQb0lKRlAwTlAyRTdlSFFuVTFNZmh1c3IyVnZWbWY3eHJKSWxQTndLSTlpNTh5VEU4djFjX0VRNlEtM01lOGVHdk9SN3JWcXBkdmhQYW5WcENoaTc0Wk1uVHZyOW43NGtKZm10c3Q4aUFlN0pGRVQzNmJzT1JsZ0Z2T0hpZGxBTGtmb0ppdDBn?oc=5",
-   "lang": "en",
-   "category": "news",
-   "published": "2026-12-06T08:24:01.000Z",
-   "found": "2026-12-06T08:32:33.704Z"
-  },
-  {
-   "title": "Après Yamal, Pedri ajoute aux soucis de Flick avant d’affronter Manchester City",
-   "source": "شبكة تواصل الإخبارية",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5CYUJ5dGpHY2I0OURLbHdjVU1NRUI3amVZTWhaZlk2aEFoZHZZSzhfR1doSDZ3SFhyaUhTa1Q4SlFYdkNDSUFsSUEtZFdqcGxvakdF?oc=5",
-   "lang": "fr",
-   "category": "news",
-   "published": "2026-12-06T08:14:02.000Z",
-   "found": "2026-12-06T08:32:33.704Z"
-  },
-  {
-   "title": "After Yamal, Pedri adds to Flick’s pain before Manchester City clash",
-   "source": "شبكة تواصل الإخبارية",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqMVdFRjNDeXBiTFA1MzhyaWF4dDZJcG1yWnM4RU1yU3NrTG5aMElHS2t5S2VxdHZ6OE0zQ3liUTJsNzlvaThoMXlXQjNCaERBN0dn?oc=5",
-   "lang": "en",
-   "category": "news",
-   "published": "2026-12-06T08:12:00.000Z",
-   "found": "2026-12-06T08:32:33.704Z"
-  },
-  {
-   "title": "Barça : inquiétude pour Pedri et João Cancelo",
-   "source": "Foot Mercato",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPendyZHNuWE5iMkhZT3Y2Q1BmRXBXTWtlandqNDI2U3daVDJKajZZVDZkalJRak80a3loaDVEay1NQTlGTnZRSjYyV05uRndnai1yTjVFUUtSYmhCQTFwN1NOdWFGbGRsc3ZBWHc5dzVlSXBnZVk3QmlWQ2l2di1EaW85ZGhaSm1sZmlISDJXN3h5MEN3eE13?oc=5",
-   "lang": "fr",
-   "category": "news",
-   "published": "2026-12-06T08:11:03.000Z",
-   "found": "2026-12-06T08:32:33.704Z"
-  },
-  {
-   "title": "Tras Yamal, Pedri multiplica los problemas de Flick antes del duelo ante el Manchester City",
-   "source": "Goal.com",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMWctMlFVbGNpWkQxaWFTdEN5QzJySFZKUk1xNTlKeU1MV0ZyTlB0SHRRSzFHcUNRTEc3dmVBQW1RZTlHX1pCUHZiNnhOeVJCZ3A3M3B2bU5rVWVYbnd0ekZJR3IyTU55RzA1WUZlUThHenk3dU5SUmVrRmk5UWhGZEJNcU5mdGFsd2FVb3dmMW9hSXIxbUhTc1VUcUtGQkFEbU8wcVQyUkxLMXdfZzUzS19JZ3lHTGlnOTVhQ19HaGNtVmpwZEQ3T3lySmhUenZCendET0tiTHpxSzQ?oc=5",
-   "lang": "es",
-   "category": "news",
-   "published": "2026-12-06T08:08:38.000Z",
-   "found": "2026-12-06T08:32:33.704Z"
-  },
-  {
-   "title": "Depois de Yamal, Pedri aumenta as dores de cabeça de Flick antes do duelo contra o Manchester City",
-   "source": "Goal.com",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUklwaFJYLXE5OUhfN1FTLTFnT3U2aHc4dk9fcnRDRGxwYUZNRnhOTkFMZzNGYWRoX3g4RXhHZGFTeEpOTXNQdE5yTmtZSHRLVlhmODBDV0JBVEFHY3lGRllOMkpLRFNuSWRQUEtwNkhYamVadVNzZllfNXo3dDhkbnl1Ymx0cEk3V1o2YUJWQzNuaktTUEVlQ1NHRDc2TVRlcC1tNGQ4LThEc0ZiS2FQM3BhTTIxTWdMaTZzUnVtZ1VGSktRR0FlYkQ4UXFEdkt3eDdCMWVmTkgtSG9hSU1jSUtJWGZlaW5ER2N3?oc=5",
-   "lang": "pt",
-   "category": "news",
-   "published": "2026-12-06T08:08:00.000Z",
-   "found": "2026-12-06T08:32:33.704Z"
-  },
-  {
-   "title": "Barcelona confirma lesión de Pedri en el aductor derecho y se perdería al menos tres partidos",
-   "source": "懂球帝",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9rMFJEbGJVZ3lYNmZNVGlQMzEyTWU1NDRoU3lQdnRmTGxKN2ItcUJINjFqZVlyRUJZS3lYTjVfLVB4NjhOUGNTTE55NkJuMGs?oc=5",
-   "lang": "es",
-   "category": "news",
-   "published": "2026-12-06T08:06:00.000Z",
-   "found": "2026-12-11T01:07:18.214Z"
-  },
-  {
-   "title": "Pedri sparks alarm at Barcelona ahead of the Manchester City clash",
-   "source": "Comuniate",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWHJjczhaRUZKZWFud096SWFDdFBiSzEtYVRkNkhZSGt3YUloTlJQWmQtSndXZjlwNkxVZmMtd2lpMEs3WmZTaE8xRTQ0d2t2SVlEMWh3eldMX2NiSmdLU0xkRVlHeldYTmJOYlBkVzk3RTZXV0xTaXcwdDNOdk5FM2c4WHQwSEg2dDVmT09BMzNZbDJ6aUloMmhHNGZDZ1BIRHlXQUd0c0FCc0M5S1NF?oc=5",
-   "lang": "en",
-   "category": "news",
-   "published": "2026-12-06T08:00:07.000Z",
-   "found": "2026-12-06T17:39:37.585Z"
-  },
-  {
-   "title": "Pedri raises concern for Barcelona",
-   "source": "YSscores",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZTllb0poZjhMbHNXMFMxRDMyeDJOQUFZUWVudFF6MG5LSHZ4a3JvdE9uQmRfUW9mdGo5QzFPZ2V4Y0FEd3BuSEdPcVhfb2JLSldLSkxjYUw0czkza0ZTMkxPMzktOXdTTDduRldqeVB6Y1BjQ2xtT2hLaHhWNy1Xb0xB?oc=5",
-   "lang": "en",
-   "category": "news",
-   "published": "2026-12-06T07:59:54.000Z",
-   "found": "2026-12-06T17:39:37.585Z"
-  },
-  {
-   "title": "Barcelona anuncia lesión leve de Pedri y lo descarta hasta el partido con Real Sociedad",
-   "source": "懂球帝",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBfMUdMVy1KUmRBMHBkVnBTclZmNjRFM1lqY01GQTZvZ0RZeXNCVmRkd0pBY0lsYldIWC1QU0xGcFNkWU1tZTFFWjQzU2FBRlk?oc=5",
-   "lang": "es",
-   "category": "news",
-   "published": "2026-12-06T07:51:00.000Z",
-   "found": "2026-12-13T00:54:36.246Z"
-  },
-  {
-   "title": "Barcelona's Pedri and Cancelo face medical tests before Man City clash",
-   "source": "懂球帝",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE00cFM2d3NJUE1OYk9LdUtreEs2cGpHZ1J0XzQ1ODhPNDBRQlRBV25qWTlSLUY5bXpoZGVzQXo4eVJ0YUx1QTgzVXFKOF9xbTg?oc=5",
-   "lang": "en",
-   "category": "news",
-   "published": "2026-12-06T07:50:00.000Z",
-   "found": "2026-12-06T17:39:37.585Z"
-  },
-  {
-   "title": "Barcellona, Pedri e Cancelo in dubbio per il Manchester City: visite mediche domenica",
-   "source": "懂球帝",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1CQndsbjk2Rm1ReGZ1d3ZrMm5sa0lxcFRXU2ZJQ25VOTBEamRqZTZCQ3VnakR1eVFmWjBJaWd3ajJINEhQckNwVC1FNWdNb1k?oc=5",
-   "lang": "it",
-   "category": "news",
-   "published": "2026-12-06T07:50:00.000Z",
-   "found": "2026-12-08T19:26:57.575Z"
-  },
-  {
-   "title": "Alarma en el Barça por Pedri a dos días del City",
-   "source": "Dosis Futbolera",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUHU4S3dqOXdidUpNVlI2ZlR4Rjc5eTJ5ak1kM09vWi1HX2lla0pRMTJveWxVbFZULW5URHpkSnlJb3dMbGRMWFlSTUVObXNPbVl3TnBNSjJ3d1l0UG5QVTFVYkJTTF96X3JvdmJCUzNSZmRDeHBhOVZPX3gwZl9PaVlMVHQzb2s0OFEwZ0JBajNCeVE?oc=5",
-   "lang": "es",
-   "category": "news",
-   "published": "2026-12-06T07:43:18.000Z",
-   "found": "2026-12-06T08:32:33.704Z"
-  },
-  {
-   "title": "Barça : énorme inquiétude pour Pedri, il termine le match contre le Celta Vigo blessé",
-   "source": "Onze Mondial",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcGlTaHFIMVdhQzBjZ09ueGNHWEJDeUlCQ1ZzOTB5bFo0eXZpQmcybkUtSy16ZEZHN211amlYR3VNQWhxZE5oM2FQcVlzdVl0RmhjcGtwV3JZcEpMcjMtMnZsQzVLQmU2aFRNRzFWSzhnVVAtZUZPc0s2YTBIUHdhNUllWDVyTmpJMjd2X1VJdHNPLUw3eHlpYnJIczg4SW53SzB5VV9rckJ1bGdGMVlJZWxoNkNxSWFGMEpaNGVucWg?oc=5",
-   "lang": "fr",
-   "category": "news",
-   "published": "2026-12-06T07:29:00.000Z",
-   "found": "2026-12-06T08:32:33.704Z"
-  },
-  {
-   "title": "Barcelona's Pedri out of Champions League clash against Manchester City",
-   "source": "Hindustan Times",
-   "url": "https://www.hindustantimes.com/sports/football/barcelonas-pedri-out-of-champions-league-clash-against-manchester-city-101796569656730.html",
-   "lang": "",
-   "category": "news",
-   "published": "2026-12-06T07:10:00.000Z",
-   "found": "2026-12-06T17:39:37.585Z"
-  },
-  {
-   "title": "\"Барселона\" ризикує втратити Педрі перед матчем із \"Манчестер Сіті\"",
-   "source": "Dynamomania.com",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZE9lZW1IVHNDRzN6QkNGaTJkYllGYVBIVTFwMlJsR1VXcFp2bi0wenAtTGUyUC1RUEtqY0MtaWRVWXpBZElIbENWU3lJNmZCZXV2RFp6M2o1bUNycVpmcVo2UkM2a2tabXJuWGtIellYSEV3WDc1VUFMOXlNTmhfZk50NmsyMmVwajFiT0MxMG9ONTZUam1tcW1NRl94YnVJTi1xb0V5TQ?oc=5",
-   "lang": "uk",
-   "category": "news",
-   "published": "2026-12-06T06:58:00.000Z",
-   "found": "2026-12-06T23:55:56.223Z"
-  },
-  {
-   "title": "Pedri, baja de 10 a 15 días y se pierde el Barça-Manchester City",
-   "source": "懂球帝",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5PTHhUQ1RQSUNoekhodDR3Z1FPUGRuRmJ2QWdlMFB5bEp5Wk1PZ3lDR19Wdm50Z0puOU9vQzFkRldQcTlMNk81NTRPOFRHOFE?oc=5",
-   "lang": "es",
-   "category": "news",
-   "published": "2026-12-06T06:20:00.000Z",
-   "found": "2026-12-08T19:26:57.575Z"
-  },
-  {
-   "title": "Pedri révèle les différences entre Xavi et Hansi Flick",
-   "source": "Bota Sot",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ2hYQkJLZGE4S3JnTVlFdE50Mm1zZ0FpTkQ4RjdRRm9iOXlGM0hOVVZMQjBtWnpfdEsyWmFDblZ0VjVPUUtmbTVzTUFpTXQxaUJRU09RdG5OUFN3OGwwdmRyY1FpMFROejZ3YVR0NERCU1FzVEVkM2dQOWxUX29pQVcyUVFUcGJDd2tWNlpQWmpJWkl6bjJ4ZkV1WV9EbXo0aVZJ?oc=5",
-   "lang": "fr",
-   "category": "news",
-   "published": "2026-12-06T06:00:36.000Z",
-   "found": "2026-12-06T17:39:37.585Z"
-  },
-  {
-   "title": "Pedri - estadísticas, carrera y valor de mercado",
-   "source": "FotMob",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9pNGhWUEk4V0cyNk1INlBUdW90YjBNMnZYM181WElPMWZWRWRGUU5tMDFET2pIeG0xeVpHU2hrMWJnaERJQ2pxWC1seHNJMzlPN19MMWs5UjhoVHozMDlWWQ?oc=5",
-   "lang": "es",
-   "category": "news",
-   "published": "2026-12-06T05:25:49.000Z",
-   "found": "2026-12-07T06:38:12.234Z"
-  },
-  {
-   "title": "Por qué Pedri es indiscutible con el Barça y no con España",
-   "source": "MUNDIARIO",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPLUYyd1RPaWp4MFdmc1JoVkdiWEVaU2ZfbFFlTk5uOVRiUG1wQTAtcmNhb1VBZUZVTzl1REZmclhfWTlkNUhVWDZrVlFFd3hQOEJYM3RvZHhXeURURzMyYlJBTDB1RWh2VEo4ekFQTG1qZWktcVRtY3ZKRzhNcXFHdnNYQTJiM2RJdFpkUGtZSmVNTmxJbFBQVXEzajRGTE95eW40cdIBqgFBVV95cUxNZTNCNUlaamN1Ym1COFpXaGlSZ3BtQTdaWjVKM2Z3OVZxSURDajZkcW1EcmpQYnhuRXJnYnpveXhjSDgzdURsbENSbjJiQkRJaS0taG95TWFrZ3FwZFFESG95VzVrVGZyZXYwMWEwWl9UYjhIai12T0xPM1VBZzdVUW9qdzdTejhIVmRKSlk1eGNvS0g0NFhwM3VKMi0zZ0JmQXg4SjRoNnR4dw?oc=5",
-   "lang": "es",
-   "category": "news",
-   "published": "2026-12-06T05:11:51.000Z",
-   "found": "2026-12-06T08:32:33.704Z"
-  },
-  {
-   "title": "Comunicado médico de Pedri",
-   "source": "FC Barcelona",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYjZYczBzV1JUUWQ2cjh1NjEwUks4c2wzQ2dNWDJhSElBWDZJZ0hCRWpCRHczaVYzdE9LaTRNOXFFclRhS2ViYWM1RkcyY2NLRUViZW51QkZmNHZUaHhPT0NmQWFwMEtxZUZFWmtvc2d6eHk4RFdrWUFoaURzeG9iZ0lFM1hra0JhUXBKOVl4QUtfaE1LRjBpdUtn?oc=5",
-   "lang": "es",
-   "category": "news",
-   "published": "2026-12-06T04:05:00.000Z",
-   "found": "2026-12-06T17:39:37.585Z"
-  },
-  {
-   "title": "Communiqué médical de Pedri",
-   "source": "Site officiel du FC Barcelone",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOUdLUHBQRlN2ZWxnWTR5UFc3dFdaZ1MwVlZQLXVJWk1ucnFTamN0UUdicmNzc0NQelBCby05aDAtdlNCUHp1Qk9ENGJfbmY4Z2cxalpsM3hRTUdxenJ0UnhYa25wR0ZETkdkMkx3aWROUTZ1T2JpR0laZDNLT1pyYmppaElxN0NZRlhJbWxCYTB4Smdqb1Rxek9NMW1pdWRHOVdRTE5LUXZUSldWcVg0?oc=5",
-   "lang": "fr",
-   "category": "news",
-   "published": "2026-12-06T04:05:00.000Z",
-   "found": "2026-12-07T20:30:20.831Z"
-  },
-  {
-   "title": "IN SPAGNA - Barcellona, Flick perde anche Pedri per infortunio, ecco quanto starà fuori",
-   "source": "Napoli Magazine",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOam9taDRYNnlwNVY1elBPY2ZJZlpuMmJ6QklyTFA5cTB5UzVhVVZWV3RVbk4yQ3l3TmFsY2s4TEE0ZWtlM3NXWjM3N24yWmFGalA1LUdPaVphb2xwZFItU1JxSmdvVW14T2dfZTNLLUpVVVZUbi1DYTN5aXExZWZXSmZEeGs4cmZUOHdLVWxKdlNSSlB5bUNSUkJnYWtXTXBBZlk3MEw1T3ZJM21PQkxNeFpiR2FTRmlkOUFkVXYyam9DUlhuREhyUjU1VnRYUlA3MXVlRTZLbw?oc=5",
-   "lang": "it",
-   "category": "news",
-   "published": "2026-12-06T04:00:05.000Z",
    "found": "2026-12-06T17:39:37.585Z"
   }
  ]
